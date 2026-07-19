@@ -1,7 +1,5 @@
 ## Portfolio Website
 
-This project was developed as part of the Web Development Internship at SkillCraft Technology.
-
 The Portfolio Website showcases my skills, projects, education, and contact information through a clean and responsive user interface.
 
 ## Features
